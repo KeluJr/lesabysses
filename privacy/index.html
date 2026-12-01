@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>body{margin:0}</style>
+<title>Les Abysses Privacy</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500&display=swap">
+<style>
+/* Single deep-sea look by choice: one dark palette, explicit colors. Layout: narrow reading column under a depth-gauge header. */
+:root{
+  --abyss:#04121d; --water:#0a2a3d; --ink:#e6f2f5; --muted:#9db8c2; --glow:#5fe0d3; --rule:#173f52;
+  --display:"Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --body:"Inter", "Segoe UI", system-ui, sans-serif;
+  color-scheme: dark;
+}
+body{background:linear-gradient(180deg,var(--water) 0,var(--abyss) 420px) var(--abyss);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.65}
+.wrap{max-width:68ch;margin:0 auto;padding-block:48px 72px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:28px}
+header{display:flex;flex-direction:column;gap:10px;border-bottom:1px solid var(--rule);padding-bottom:24px}
+.brand{font-family:var(--display);font-weight:600;letter-spacing:.22em;text-transform:uppercase;font-size:13px;color:var(--glow)}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(30px,6vw,44px);line-height:1.1;margin:0;text-wrap:balance}
+.meta{color:var(--muted);font-size:14px;margin:0}
+.depth{font-variant-numeric:tabular-nums;color:var(--muted);font-size:12px;letter-spacing:.08em}
+section{display:flex;flex-direction:column;gap:6px}
+h2{font-family:var(--display);font-weight:500;font-size:18px;margin:0;color:var(--ink)}
+p{margin:0;color:var(--ink)}
+nav{display:flex;flex-wrap:wrap;gap:18px;border-top:1px solid var(--rule);padding-top:20px;font-size:14px}
+a{color:var(--glow);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--glow);outline-offset:3px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><span class="brand">Les Abysses</span><h1>Privacy Policy</h1><p class="meta">Les Abysses Publisher · Last updated: December 1, 2026</p><span class="depth">1 000 m — midnight zone</span></header>
+<section><h2>1. Who we are</h2><p>Les Abysses Publisher (&quot;the App&quot;) is a private publishing tool used only by the owner of the Les Abysses TikTok account.</p></section>
+<section><h2>2. Data we access</h2><p>When the owner authorizes the App through TikTok Login Kit, the App receives basic account information (open ID, display name) to confirm the connected account, and an access token used to upload videos to that account.</p></section>
+<section><h2>3. How data is used</h2><p>The data is used only to publish Les Abysses videos to the owner&#x27;s own TikTok account and to check the publishing status.</p></section>
+<section><h2>4. Storage and security</h2><p>Tokens are stored locally on the owner&#x27;s computer only. No data is sold, shared with third parties, or used for advertising or profiling.</p></section>
+<section><h2>5. Third-party users</h2><p>The App does not collect any data from TikTok viewers or other users.</p></section>
+<section><h2>6. Retention and deletion</h2><p>Tokens can be revoked at any time from the TikTok app settings (Security &gt; Manage app permissions). Local copies are deleted on request.</p></section>
+<section><h2>7. Contact</h2><p>Through the Les Abysses TikTok account.</p></section>
+<nav><a href="../">Les Abysses</a><a href="../terms/">Terms of Service</a><a href="../privacy/">Privacy Policy</a></nav>
+</div>
+</body>
+</html>

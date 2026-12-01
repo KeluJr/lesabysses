@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>body{margin:0}</style>
+<title>Les Abysses Authorization</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500&display=swap">
+<style>
+/* Single deep-sea look by choice: one dark palette, explicit colors. Layout: narrow reading column under a depth-gauge header. */
+:root{
+  --abyss:#04121d; --water:#0a2a3d; --ink:#e6f2f5; --muted:#9db8c2; --glow:#5fe0d3; --rule:#173f52;
+  --display:"Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --body:"Inter", "Segoe UI", system-ui, sans-serif;
+  color-scheme: dark;
+}
+body{background:linear-gradient(180deg,var(--water) 0,var(--abyss) 420px) var(--abyss);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.65}
+.wrap{max-width:68ch;margin:0 auto;padding-block:48px 72px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:28px}
+header{display:flex;flex-direction:column;gap:10px;border-bottom:1px solid var(--rule);padding-bottom:24px}
+.brand{font-family:var(--display);font-weight:600;letter-spacing:.22em;text-transform:uppercase;font-size:13px;color:var(--glow)}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(30px,6vw,44px);line-height:1.1;margin:0;text-wrap:balance}
+.meta{color:var(--muted);font-size:14px;margin:0}
+.depth{font-variant-numeric:tabular-nums;color:var(--muted);font-size:12px;letter-spacing:.08em}
+section{display:flex;flex-direction:column;gap:6px}
+h2{font-family:var(--display);font-weight:500;font-size:18px;margin:0;color:var(--ink)}
+p{margin:0;color:var(--ink)}
+nav{display:flex;flex-wrap:wrap;gap:18px;border-top:1px solid var(--rule);padding-top:20px;font-size:14px}
+a{color:var(--glow);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--glow);outline-offset:3px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><span class="brand">Les Abysses</span><h1>Authorization</h1><p class="meta">Les Abysses Publisher</p><span class="depth">4 000 m — abyssal plain</span></header>
+<section><h2>Authorization received</h2><p>If you see this page after logging in with TikTok, the authorization succeeded. Copy the full address of this page from the address bar and paste it into the Les Abysses Publisher setup script.</p></section>
+<nav><a href="../">Les Abysses</a><a href="../terms/">Terms of Service</a><a href="../privacy/">Privacy Policy</a></nav>
+</div>
+</body>
+</html>
